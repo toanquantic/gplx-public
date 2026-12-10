@@ -2,6 +2,11 @@
 
 Trang hỗ trợ của ứng dụng **Ôn thi GPLX** (`com.toanquantic.gplx`) trên Google Play và App Store: ôn thi lý thuyết giấy phép lái xe các hạng theo bộ 600 câu sát hạch.
 
+## Tải ứng dụng
+
+- Android: [Google Play](https://play.google.com/store/apps/details?id=com.toanquantic.gplx)
+- iPhone, iPad: [App Store](https://apps.apple.com/vn/app/id6823539175)
+
 ## Liên hệ
 
 Gặp lỗi, cần góp ý hay hỏi về bản Pro, vui lòng gửi email tới **toanquantic@gmail.com**. Nếu báo lỗi, hãy ghi kèm hạng đang ôn, số câu hỏi (nếu có) và dòng máy.
